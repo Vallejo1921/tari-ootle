@@ -57,6 +57,8 @@ from pathlib import Path
 # Reuse the publish list as the single source of truth.
 sys.path.insert(0, str(Path(__file__).parent))
 from publish_crates import (  # type: ignore[import-not-found]
+import utils.transport
+import utils.session
     CRATES,
     TIER_LABELS,
     published_versions,
